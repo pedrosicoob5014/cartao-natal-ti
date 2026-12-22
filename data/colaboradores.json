@@ -1,0 +1,25 @@
+[
+  {
+    "nome": "Pedro",
+    "foto": "assets/fotos/pedro.jpg",
+    "mensagem": "Feliz Natal, Rosângela!\n\nRosângela, nossa recepcionista, a primeira pessoa que encontramos ao chegar à UAD e, muitas vezes, a primeira responsável por fazer nosso dia começar bem, com aquele bom-dia que já faz parte da rotina de todos!\n\nVocê é o nosso cartão de boas-vindas, sempre ali para receber as pessoas, orientar, atender e ainda cuidar da movimentação dos malotes, que também têm endereço certo nas suas mãos!\n\nMas sabemos que sua personalidade vai muito além da recepção. Temos também uma cantora por aqui! Entre um atendimento, um malote e outro, sempre pode surgir uma oportunidade para soltar a voz e mostrar esse talento. E, quando não está cantando, talvez esteja descobrindo uma nova receita para testar na cozinha! Afinal, quem gosta de aprender receitas novas está sempre preparando alguma novidade — e quem sabe um dia a TI não seja contemplada com uma degustação oficial?\n\nQueremos agradecer pelo carinho, pela atenção e pela dedicação com que você recebe todos os dias quem passa por essa porta. Seu trabalho faz uma enorme diferença na rotina de toda a cooperativa.\n\nQue seu Natal seja repleto de alegria, paz e bons momentos com sua família. Que 2027 traga muita saúde, realizações, novas receitas deliciosas e muitos motivos para continuar cantando e espalhando essa energia boa por onde passar."
+  },
+  {
+    "nome": "João",
+    "foto": "assets/fotos/joao.jpg",
+    "mensagem": "Que nunca faltem motivos para sorrir e celebrar. Feliz Natal!"
+  },
+  {
+    "nome": "Ana Exemplo Silva",
+    "chamarDe": "Ana",
+    "mensagem": "Este exemplo não tem foto cadastrada, então aparece a imagem padrão.\n\nEle também mostra como quebrar a mensagem em dois parágrafos."
+  },
+  {
+    "nome": "Ana Exemplo Souza",
+    "chamarDe": "Ana",
+    "apelidos": [
+      "Aninha"
+    ],
+    "mensagem": "Este exemplo mostra o que acontece quando duas pessoas têm o mesmo primeiro nome: o site pergunta qual delas é você."
+  }
+]

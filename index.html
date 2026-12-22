@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Um presente de Natal para você</title>
+  <meta name="description" content="A equipe de Tecnologia da Informação preparou uma surpresa de Natal para você.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#053440">
+  <meta property="og:title" content="Um presente de Natal para você">
+  <meta property="og:description" content="A equipe de Tecnologia da Informação preparou uma surpresa especial.">
+  <link rel="icon" type="image/png" href="assets/imagens/icone.png">
+  <link rel="apple-touch-icon" href="assets/imagens/icone.png">
+  <link rel="preload" as="image" href="assets/imagens/lacre.webp">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fontes/great-vibes-latin-400-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-tela="abertura">
+
+  <!-- Cenário compartilhado por todas as telas -->
+  <div class="cenario" aria-hidden="true">
+    <div class="arvore"><img src="assets/imagens/arvore.webp" alt=""></div>
+    <div class="arvore arvore--espelhada"><img src="assets/imagens/arvore.webp" alt=""></div>
+  </div>
+
+  <canvas class="neve" id="neve" aria-hidden="true"></canvas>
+
+  <main>
+    <!-- 1. Abertura: envelope → cartão → criança abrindo a carta -->
+    <section class="tela abertura" id="tela-abertura" aria-label="Abertura">
+      <div class="cartao-titulo">
+        <canvas id="anel" aria-hidden="true"></canvas>
+        <p class="ouro script"><span data-texto="abertura.linha1"></span><span data-texto="abertura.linha2"></span></p>
+        <p class="cartao-sub" data-texto="abertura.linha3"></p>
+      </div>
+
+      <picture class="familia">
+        <source media="(min-aspect-ratio: 4/5)" srcset="assets/imagens/familia-horizontal.webp">
+        <img src="assets/imagens/familia-vertical.webp" alt="Uma família abraçada com seu cachorro, ao lado da lareira e da árvore de Natal">
+      </picture>
+      <!-- Vídeo da criança abrindo a carta; sem ele, aparece a imagem da família acima -->
+      <video class="cena-video" id="video-abertura" muted playsinline preload="none" aria-label="Uma criança sentada ao lado do cachorro abre uma carta de Natal"></video>
+
+      <button class="envelope" id="envelope" type="button" aria-label="Abrir o envelope">
+        <span class="env-corpo">
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="e1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a3f4c"/><stop offset="1" stop-color="#07313c"/></linearGradient>
+              <linearGradient id="e2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#083743"/><stop offset="1" stop-color="#0b4552"/></linearGradient>
+              <linearGradient id="e3" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#062b35"/><stop offset="1" stop-color="#093b47"/></linearGradient>
+            </defs>
+            <path d="M0 0H100V100H0Z" fill="#083743"/>
+            <path d="M0 0L50 50L100 0Z" fill="url(#e1)"/>
+            <path d="M0 100L50 50L100 100Z" fill="url(#e3)"/>
+            <path d="M0 0L50 50L0 100Z" fill="url(#e2)"/>
+            <path d="M0 0L50 50L0 100" fill="none" stroke="#1b6474" stroke-width="1" vector-effect="non-scaling-stroke"/>
+          </svg>
+        </span>
+        <span class="env-aba">
+          <span class="env-aba-forma"><span></span></span>
+          <svg class="env-brilhos" viewBox="0 0 100 140" aria-hidden="true">
+            <g fill="#f3d38a">
+              <path d="M46 58c1 9 2 11 12 13c-10 2-11 4-12 15c-1-11-2-13-12-15c10-2 11-4 12-13z"/>
+              <path d="M70 30c.6 4 1 5 5 6c-4 1-4.400 2-5 6c-.6-4-1-5-5-6c4-1 4.400-2 5-6zM28 92c.6 4 1 5 5 6c-4 1-4.400 2-5 6c-.6-4-1-5-5-6c4-1 4.400-2 5-6zM66 84c.5 3 1 4 4 4.500c-3 .5-3.500 1.500-4 4.500c-.5-3-1-4-4-4.500c3-.5 3.500-1.500 4-4.500z"/>
+              <circle cx="58" cy="44" r="1.200"/><circle cx="80" cy="18" r="1.100"/><circle cx="62" cy="22" r=".9"/><circle cx="86" cy="48" r="1"/><circle cx="36" cy="76" r="1.100"/><circle cx="20" cy="110" r="1.200"/><circle cx="50" cy="102" r=".9"/><circle cx="76" cy="66" r="1.100"/><circle cx="88" cy="4" r=".9"/><circle cx="40" cy="48" r=".9"/><circle cx="14" cy="98" r=".8"/>
+            </g>
+          </svg>
+          <img class="env-lacre" src="assets/imagens/lacre.webp" alt="" width="900" height="900">
+        </span>
+        <span class="env-dica" data-texto="abertura.dica"></span>
+      </button>
+
+      <button class="pular" id="pular" type="button" data-texto="abertura.pular"></button>
+    </section>
+
+    <!-- 2. Identificação -->
+    <section class="tela" id="tela-identificacao" aria-labelledby="titulo-id">
+      <h1 class="ouro script titulo entra" id="titulo-id" tabindex="-1" data-texto="identificacao.titulo"></h1>
+      <div class="papel entra">
+        <h2 data-texto="identificacao.subtitulo"></h2>
+        <p data-texto="identificacao.paragrafo1"></p>
+        <p data-texto="identificacao.paragrafo2"></p>
+        <form id="form-nome" novalidate autocomplete="off">
+          <label for="nome" data-texto="identificacao.pergunta"></label>
+          <input id="nome" name="nome" type="text" maxlength="60" autocapitalize="words" autocomplete="given-name" spellcheck="false" enterkeyhint="send" aria-describedby="aviso-nome">
+          <p class="aviso" id="aviso-nome" role="alert"></p>
+          <div class="opcoes" id="opcoes" hidden></div>
+          <button class="botao" type="submit" data-texto="identificacao.botao"></button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 3. Kobyte procurando o presente -->
+    <section class="tela" id="tela-busca" aria-label="Procurando sua mensagem">
+      <div class="busca-palco">
+        <!-- O caminho do vídeo é definido em js/mensagens.js -->
+        <video id="video-kobyte" playsinline preload="none" hidden></video>
+        <div class="busca-reserva" id="busca-reserva">
+          <div class="rack"><img src="assets/imagens/rack.webp" alt=""><div id="leds"></div></div>
+          <img class="busca-kobyte" src="assets/imagens/kobyte-laptop.webp" alt="Kobyte procurando seu presente em um rack de servidores enfeitado para o Natal">
+        </div>
+      </div>
+      <p class="busca-frase" id="busca-frase" role="status"></p>
+      <div class="cordao" id="cordao" aria-hidden="true"></div>
+    </section>
+
+    <!-- 4. Presente e mensagem personalizada -->
+    <section class="tela" id="tela-mensagem" aria-labelledby="msg-nome">
+      <div class="presente" id="presente" aria-hidden="true">
+        <div class="presente-luz"></div>
+        <img class="presente-base" src="assets/imagens/presente-base.webp" alt="">
+        <img class="presente-tampa" src="assets/imagens/presente-tampa.webp" alt="">
+      </div>
+      <article class="mensagem" id="mensagem">
+        <h1 class="msg-titulo" tabindex="-1" id="msg-nome"><span class="ouro script" id="msg-pessoa"></span> <span id="msg-chamada"></span></h1>
+        <div class="papel papel--mensagem">
+          <figure class="foto" id="foto"><img id="msg-foto" alt=""></figure>
+          <p class="msg-texto" id="msg-texto"></p>
+          <p class="msg-assinatura"><span class="script" data-texto="mensagem.assinatura1"></span><span data-texto="mensagem.assinatura2"></span></p>
+          <img class="msg-lacre" src="assets/imagens/lacre.webp" alt="" loading="lazy">
+        </div>
+        <button class="botao botao--claro" id="recomecar" type="button" data-texto="mensagem.botao"></button>
+      </article>
+    </section>
+
+    <!-- 5. Nome não encontrado -->
+    <section class="tela" id="tela-nao-encontrado" aria-labelledby="titulo-ops">
+      <div class="ops-cena" aria-hidden="true">
+        <img class="ops-kobyte" src="assets/imagens/kobyte-sorrindo.webp" alt="">
+        <img class="ops-caixa" src="assets/imagens/presente-base.webp" alt="">
+      </div>
+      <div class="papel">
+        <h1 id="titulo-ops" tabindex="-1"></h1>
+        <p class="ops-piada" id="ops-piada"></p>
+        <p id="ops-convite"></p>
+        <p class="ops-procurado" id="ops-procurado"></p>
+        <button class="botao" id="tentar" type="button" data-texto="naoEncontrado.botao"></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape" data-texto="rodape"></footer>
+
+  <button class="musica" id="musica" type="button" aria-pressed="false" aria-label="Tocar música">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v11.500" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.500" cy="18" r="2.600" fill="currentColor"/><circle cx="16.500" cy="15.700" r="2.600" fill="currentColor"/><path class="musica-corte" d="M4 4l16 16" stroke="currentColor" stroke-width="1.700" stroke-linecap="round"/></svg>
+  </button>
+
+  <noscript>Ative o JavaScript do navegador para abrir o seu presente.</noscript>
+
+  <script src="js/mensagens.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
