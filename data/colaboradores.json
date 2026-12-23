@@ -1,28 +1,36 @@
 [
   {
-    "nome": "Pedro",
+    "nome": "Rosângela",
+    "chamarDe": "Rosângela",
+    "apelidos": [
+      "Rosângela"
+    ],
     "foto": "assets/fotos/pedro.jpg",
-    "mensagem": "Feliz Natal, Rosângela!\n\nRosângela, nossa recepcionista, a primeira pessoa que encontramos ao chegar à UAD e, muitas vezes, a primeira responsável por fazer nosso dia começar bem, com aquele bom-dia que já faz parte da rotina de todos!\n\nVocê é o nosso cartão de boas-vindas, sempre ali para receber as pessoas, orientar, atender e ainda cuidar da movimentação dos malotes, que também têm endereço certo nas suas mãos!\n\nMas sabemos que sua personalidade vai muito além da recepção. Temos também uma cantora por aqui! Entre um atendimento, um malote e outro, sempre pode surgir uma oportunidade para soltar a voz e mostrar esse talento. E, quando não está cantando, talvez esteja descobrindo uma nova receita para testar na cozinha! Afinal, quem gosta de aprender receitas novas está sempre preparando alguma novidade — e quem sabe um dia a TI não seja contemplada com uma degustação oficial?\n\nQueremos agradecer pelo carinho, pela atenção e pela dedicação com que você recebe todos os dias quem passa por essa porta. Seu trabalho faz uma enorme diferença na rotina de toda a cooperativa.\n\nQue seu Natal seja repleto de alegria, paz e bons momentos com sua família. Que 2027 traga muita saúde, realizações, novas receitas deliciosas e muitos motivos para continuar cantando e espalhando essa energia boa por onde passar."
+    "mensagem": "Rosângela, nossa recepcionista, a primeira pessoa que encontramos ao chegar à UAD e, muitas vezes, a primeira responsável por fazer nosso dia começar bem, com aquele bom-dia que já faz parte da rotina de todos!\n\nVocê é o nosso cartão de boas-vindas, sempre ali para receber as pessoas, orientar, atender e ainda cuidar da movimentação dos malotes, que também têm endereço certo nas suas mãos!\n\nMas sabemos que sua personalidade vai muito além da recepção. Temos também uma cantora por aqui! Entre um atendimento, um malote e outro, sempre pode surgir uma oportunidade para soltar a voz e mostrar esse talento. E, quando não está cantando, talvez esteja descobrindo uma nova receita para testar na cozinha! Afinal, quem gosta de aprender receitas novas está sempre preparando alguma novidade — e quem sabe um dia a TI não seja contemplada com uma degustação oficial?\n\nQueremos agradecer pelo carinho, pela atenção e pela dedicação com que você recebe todos os dias quem passa por essa porta. Seu trabalho faz uma enorme diferença na rotina de toda a cooperativa.\n\nQue seu Natal seja repleto de alegria, paz e bons momentos com sua família. Que 2027 traga muita saúde, realizações, novas receitas deliciosas e muitos motivos para continuar cantando e espalhando essa energia boa por onde passar."
   },
   {
-    "nome": "João",
+    "nome": "Gabriela",
+    "chamarDe": "Gabriela",
+    "apelidos": [
+      "Gabi"
+    ],
     "foto": "assets/fotos/joao.jpg",
-    "mensagem": "Que nunca faltem motivos para sorrir e celebrar. Feliz Natal!"
+    "mensagem": "Gabriela, nossa secretária executiva, a verdadeira rainha dos conselheiros e, agora, oficialmente, a primeira maratonista da cooperativa!\n\nSabemos que sua rotina não é para qualquer um. Afinal, responder às demandas de três diretores e de mais de dez conselheiros, organizar reuniões, acompanhar pautas e garantir que tudo aconteça exige uma habilidade que poucos possuem. E, como consequência, é claro que uma boa parte dessa movimentação acaba chegando até a TI! 😂\n\nMas uma coisa é certa: você é uma grande parceira! Seja nas reuniões dos conselhos, nos alinhamentos de última hora ou até naquelas broncas que, de vez em quando, precisamos dividir, sabemos que podemos contar com você. Afinal, se a cobrança vem para um, melhor que venha para os dois!\n\nExtrovertida, acelerada e sempre cheia de energia, você consegue movimentar qualquer ambiente. E agora entendemos de onde vem tanto fôlego: 42 quilômetros não são para qualquer um! Ser a primeira maratonista da cooperativa não é pouca coisa. Depois dessa conquista, ficou explicado como você consegue encarar tantas semanas intensas, reuniões intermináveis, demandas de última hora e ainda manter esse ritmo que, às vezes, deixa a TI tentando recuperar o fôlego!\n\nE que Nossa Senhora das conversas do Teams continue te abençoando, mantendo as notificações sob controle, as reuniões organizadas e, principalmente, garantindo que nenhuma mensagem importante se perca no meio de tantos grupos e conversas!\n\nBrincadeiras à parte, queremos agradecer pela parceria, pela confiança e por toda a colaboração ao longo deste ano. Sabemos que sua responsabilidade é enorme e que fazer tudo acontecer nos bastidores exige muita dedicação.\n\nQue neste Natal você tenha momentos de paz, alegria e descanso. Que 2027 venha com muitas realizações, novos quilômetros de conquistas, reuniões tranquilas, conselheiros colaborativos e, se possível, menos demandas urgentes para a TI!\n\nE, se depender da sua disposição, sabemos que você encara mais 42 km sem reclamar. Só pedimos que avise antes quando a próxima maratona for de reuniões, para a TI se preparar também!"
   },
   {
     "nome": "Christina",
-    "chamarDe": "Christina",
+    "chamarDe": "Chris",
     "apelidos": [
       "Chris"
     ],
     "mensagem": "Christina, nossa coordenadora!\n\nQuem trabalha com você sabe que tranquilidade é algo relativo! Sempre tem um fluxo para cobrar, um processo para revisar ou alguma situação que precisamos explicar, mesmo quando, às vezes, nem nós mesmos sabemos direito por que determinada SLA estourou! 😂\n\nMas sabemos que, por trás de cada cobrança, existe a preocupação de fazer as coisas acontecerem da melhor maneira possível.\n\nEspontânea, parceira e sempre disposta a ajudar, você é daquelas pessoas que não medem esforços para encontrar uma solução. Muitas vezes, quando o expediente já deveria ter terminado, lá está você, ainda acompanhando as demandas, ajudando a resolver problemas e garantindo que as coisas não fiquem pelo caminho.\n\nE claro, não podemos esquecer de uma das suas funções mais importantes: nossa revisora oficial de memes! Afinal, antes de qualquer publicação, precisamos garantir que o conteúdo esteja dentro dos limites... ou pelo menos que alguém tenha avaliado os riscos! 😂\n\nBrincadeiras à parte, queremos agradecer pela parceria, pela disponibilidade, pelas orientações e por estar sempre ao nosso lado, inclusive nos momentos em que os problemas parecem não ter fim.\n\nQue neste Natal você tenha um merecido descanso, muitas alegrias e momentos especiais ao lado de quem ama. Que 2027 venha com muitas conquistas, bons resultados, menos SLAs estouradas e, quem sabe, alguns fluxos que funcionem sem precisar de cobrança!\n\nObrigado por toda a parceria. É muito bom poder contar com você nessa caminhada!"
   },
   {
-    "nome": "Ana Exemplo Souza",
-    "chamarDe": "Ana",
+    "nome": "Daniela",
+    "chamarDe": "Dani",
     "apelidos": [
-      "Aninha"
+      "Dani"
     ],
-    "mensagem": "Este exemplo mostra o que acontece quando duas pessoas têm o mesmo primeiro nome: o site pergunta qual delas é você."
+    "mensagem": "Daniela, nossa supervisora, nossa capitã!\n\nSer supervisora de uma Subárea de Tecnologia da Informação definitivamente não é uma tarefa simples. Afinal, parece que, quando chega uma notificação de problema, a próxima sempre consegue ser maior que a anterior! E, quando achamos que finalmente tudo está tranquilo, surge mais alguma coisa para testar nossos limites! 😂\n\nMas, em meio a tantos desafios, queremos que saiba o quanto sua presença e suas orientações fazem a diferença para nós.\n\nObrigado por estar sempre disposta a ajudar, ouvir, aconselhar e, quando necessário, também puxar a orelha e mostrar o caminho certo. Você sabe ser acolhedora sem deixar de ser firme, e essa combinação é muito importante para conduzir uma equipe.\n\nNós, seus meninos da TI, sabemos que nem sempre é fácil lidar com tantas demandas, problemas e responsabilidades, mas também sabemos que, com suas orientações, vamos encontrando soluções e superando cada desafio, um de cada vez.\n\nNeste Natal, queremos desejar que você receba em dobro todo o carinho, a dedicação e a atenção que oferece às pessoas ao seu redor.\n\nQue não faltem saúde, felicidade, tranquilidade e momentos especiais ao lado de quem você ama. E que 2027 traga muitas conquistas, boas notícias e, principalmente, menos notificações de problemas para a nossa capitã! \n\nObrigado por acreditar na equipe, caminhar conosco e fazer parte da nossa história."
   }
 ]

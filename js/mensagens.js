@@ -41,7 +41,7 @@ const TEXTOS = {
     "subtitulo": "Preparamos uma mensagem especial para você!",
     "paragrafo1": "Neste Natal, a equipe de Tecnologia da Informação quer deixar uma pequena lembrança e uma mensagem de carinho para quem faz parte da nossa história.",
     "paragrafo2": "Mas antes, queremos saber quem está recebendo essa surpresa.",
-    "pergunta": "Como podemos chamar você?",
+    "pergunta": "Digite seu nome!",
     "botao": "Enviar",
     "nomeVazio": "Digite seu nome para eu começar a procurar.",
     "variosNomes": "Encontrei mais de um presente com esse nome. Qual é o seu?"

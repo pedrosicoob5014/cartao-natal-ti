@@ -397,7 +397,14 @@
   document.addEventListener('visibilitychange', () => { if (document.hidden && audio && !audio.paused) alternarMusica(false); });
 
   /* ---------- Eventos ---------- */
-  $('envelope').addEventListener('click', abrirEnvelope);
+  $('envelope').addEventListener('click', () => {
+    const pagina = document.documentElement;
+    const telaCheia = pagina.requestFullscreen || pagina.webkitRequestFullscreen;
+    if (telaCheia && matchMedia('(pointer: coarse)').matches) {
+      Promise.resolve(telaCheia.call(pagina, { navigationUI: 'hide' })).catch(() => {});
+    }
+    abrirEnvelope();
+  });
   $('pular').addEventListener('click', () => terminarAbertura());
   $('musica').addEventListener('click', () => alternarMusica($('musica').getAttribute('aria-pressed') !== 'true'));
   $('nome').addEventListener('input', () => limparFormulario(true));
