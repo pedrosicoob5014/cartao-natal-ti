@@ -10,9 +10,12 @@
     "mensagem": "Que nunca faltem motivos para sorrir e celebrar. Feliz Natal!"
   },
   {
-    "nome": "Ana Exemplo Silva",
-    "chamarDe": "Ana",
-    "mensagem": "Este exemplo não tem foto cadastrada, então aparece a imagem padrão.\n\nEle também mostra como quebrar a mensagem em dois parágrafos."
+    "nome": "Christina",
+    "chamarDe": "Christina",
+    "apelidos": [
+      "Chris"
+    ],
+    "mensagem": "Christina, nossa coordenadora!\n\nQuem trabalha com você sabe que tranquilidade é algo relativo! Sempre tem um fluxo para cobrar, um processo para revisar ou alguma situação que precisamos explicar, mesmo quando, às vezes, nem nós mesmos sabemos direito por que determinada SLA estourou! 😂\n\nMas sabemos que, por trás de cada cobrança, existe a preocupação de fazer as coisas acontecerem da melhor maneira possível.\n\nEspontânea, parceira e sempre disposta a ajudar, você é daquelas pessoas que não medem esforços para encontrar uma solução. Muitas vezes, quando o expediente já deveria ter terminado, lá está você, ainda acompanhando as demandas, ajudando a resolver problemas e garantindo que as coisas não fiquem pelo caminho.\n\nE claro, não podemos esquecer de uma das suas funções mais importantes: nossa revisora oficial de memes! Afinal, antes de qualquer publicação, precisamos garantir que o conteúdo esteja dentro dos limites... ou pelo menos que alguém tenha avaliado os riscos! 😂\n\nBrincadeiras à parte, queremos agradecer pela parceria, pela disponibilidade, pelas orientações e por estar sempre ao nosso lado, inclusive nos momentos em que os problemas parecem não ter fim.\n\nQue neste Natal você tenha um merecido descanso, muitas alegrias e momentos especiais ao lado de quem ama. Que 2027 venha com muitas conquistas, bons resultados, menos SLAs estouradas e, quem sabe, alguns fluxos que funcionem sem precisar de cobrança!\n\nObrigado por toda a parceria. É muito bom poder contar com você nessa caminhada!"
   },
   {
     "nome": "Ana Exemplo Souza",
