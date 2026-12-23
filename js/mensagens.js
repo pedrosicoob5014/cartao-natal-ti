@@ -57,7 +57,7 @@ const TEXTOS = {
     "padrao": "Que o seu Natal seja cheio de paz, alegria e bons momentos ao lado de quem você ama. Obrigado por fazer parte da nossa história!",
     "assinatura1": "Com carinho,",
     "assinatura2": "equipe de Tecnologia da Informação",
-    "botao": "Abrir outro presente"
+    "botao": "Voltar"
   },
   "naoEncontrado": {
     "titulo": "Ops! Não encontrei sua mensagem... 👀",
