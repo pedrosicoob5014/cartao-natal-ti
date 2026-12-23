@@ -299,3 +299,16 @@ noscript { position: fixed; inset: auto 0 0; z-index: 9; padding: 20px; backgrou
 @font-face { font-family: "Lora"; src: url(../assets/fontes/lora.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
 .msg-texto { font-family: "Lora", Georgia, serif; font-size: 1.12rem; line-height: 1.65; font-weight: 400; text-align: left; }
 .foto { align-self: start; }
+
+/* Tela de alerta do Carlos */
+#tela-alerta { background: radial-gradient(circle at 50% 30%, rgba(120, 12, 22, .88), rgba(20, 3, 8, .97)); }
+#tela-alerta::before { content: ""; position: fixed; inset: 0; pointer-events: none; box-shadow: inset 0 0 90px 18px #ff2a3c; animation: sirene 1.8s ease-in-out infinite; }
+@keyframes sirene { 0%, 100% { opacity: .2; } 50% { opacity: .75; } }
+.alerta { position: relative; flex: none; width: min(100%, 620px); margin-block: auto; padding: 26px 22px 30px; border: 2px solid #ff4757; border-radius: 16px; background: #16080c; color: #ffe9ea; font: 400 1rem/1.6 system-ui, "Segoe UI", Roboto, sans-serif; box-shadow: 0 20px 60px rgba(0, 0, 0, .6); }
+.alerta h1 { font-size: 1.25rem; line-height: 1.35; color: #ff7b86; text-align: center; }
+.alerta p { margin-top: 16px; }
+.alerta .alerta-usuario { text-align: center; font-size: 1.1rem; }
+.alerta .alerta-selo { padding: 10px 12px; border-radius: 8px; background: #d3182b; color: #fff; font-weight: 700; text-align: center; }
+.alerta-status { color: #ffc94d; font-weight: 700; }
+.alerta .alerta-final { padding: 14px 16px; border-radius: 10px; background: #3a1218; font-size: 1.08rem; font-weight: 600; }
+.alerta .botao { display: block; margin: 24px auto 0; }

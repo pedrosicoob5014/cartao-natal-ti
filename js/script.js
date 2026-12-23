@@ -205,6 +205,17 @@
     if (buscando) return;
     buscando = true;
     try {
+
+      // Tela especial: nomes em minúsculas e sem acento
+      if (!escolhida && ['carlos', 'carlos eduardo'].includes(normalizar(nome))) {
+        $('voltar-alerta').onclick = () => { limparFormulario(false); mostrar('identificacao', 'nome'); };
+        document.activeElement?.blur();
+        mostrar('busca');
+        await animacaoDeBusca();
+        mostrar('alerta', 'titulo-alerta');
+        return;
+      }
+
       const pessoas = escolhida ? [] : await carregarLista().catch((erro) => { console.error(erro); return null; });
       const achados = escolhida ? [escolhida] : pessoas && procurar(pessoas, nome);
 
